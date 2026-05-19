@@ -1,0 +1,32 @@
+{
+  "heading": "Homework_writing",
+  "topics": [
+    {
+      "heading": "Writing Activity",
+      "questions": [
+       
+        {
+          "questionNo": 1,
+          "type":"long",
+          "question": "Read the following passage from<b> “The Moonstone” - Second Period, Chapter 1 - By Wilkie Collins</b><br><br>We had a meeting that evening of the Select Committee of the Mothers’ Small-Clothes-Conversion-Society. The object of this excellent Charity is—as all serious people know—to rescue unredeemed fathers’ trousers from the pawnbroker, and to prevent their resumption, on the part of the irreclaimable parent, by abridging them immediately to suit the proportions of the innocent son. I was a member, at that time, of the select committee, and I mention the Society here because my precious and admirable friend, Mr Godfrey Ablewhite, was associated with our work of moral and material usefulness. I had expected to see him in the boardroom, on the Monday evening of which I am now writing, and had proposed to tell him, when we met, of dear Aunt Verinder’s arrival in London. <br><br>Now, transform the passage into the present or future tense. (You are free to choose the tense form accordingly) <br>You can change the sentence structure slightly, when needed, as long as the overall meaning of the passage remains intact.",
+          "text_area": "",
+          "answer": [""]
+        },
+         {
+          "questionNo": 2,
+          "type":"long",
+          "question": "<b>Informal Email</b> <br>Write an email to your Aunt, thanking her for the wonderful party she hosted last week.<br>(Word Limit 100-120)",
+          "text_area": "",
+          "answer": [""]
+        },
+        {
+          "questionNo": 3,
+          "type":"long",
+          "question": "<b>Formal Email</b> <br><b>You are a student seeking admission to a new school, Melbourne High School.</b><br> Write an email to their principal inquiring about the admission process and any scholarships available. <br>(Word Limit 100-120)",
+          "text_area": "",
+          "answer": [""]
+        }
+      ]
+    }
+  ]
+}
